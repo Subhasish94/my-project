@@ -1,0 +1,121 @@
+html {
+	-ms-text-size-adjust: 100%;
+	-webkit-text-size-adjust: 100%;
+}
+.olufsen_main_block {
+	display: flex;
+	flex-direction: row;
+	align-items: stretch;
+	align-content: stretch;
+	flex-wrap: wrap;
+	margin: -0.3125rem;
+}
+.olufsen_each_block {
+	width: 33.33333333%;
+}
+.olufsen_each_block a {
+	display: block;
+	border-bottom: none;
+	position: relative;
+	text-align: center;
+	text-decoration: none;
+	margin: 0.3125rem;
+	padding: 45% 0;
+	overflow: hidden;
+}
+.olufsen_each_block a:after {
+	content: '';
+	position: absolute;
+	left: 0;
+	top: 0;
+	background-color: rgba(0,0,0,.25);
+	width: 100%;
+	height: 100%;
+}
+.olufsen_each_block .olufsen_image_content {
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	transition: transform .3s;
+	transform: scaleX(1);
+	padding-bottom: 0!important;
+}
+.olufsen_each_block:focus .olufsen_image_content, .olufsen_each_block:hover .olufsen_image_content {
+	transform: scale3d(1.08,1.08,1);
+}
+.olufsen_each_block .olufsen_image_content img {
+	width: 100%;
+	height: 100%;
+	-o-object-fit: cover;
+	object-fit: cover;
+	transform: none;
+	transform-origin: 49.15% 0.18%;
+	object-position: 49.15% 0.18%;
+	background-position: 49.15% 0.18%;
+	font-family: 'object-fit: cover; object-position: 49.15% 0.18%;';
+}
+.olufsen_text_content {
+	display: flex;
+	flex-direction: row;
+	align-items: end;
+	align-content: end;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0,0,0,.1);
+	transition: all .3s;
+}
+.olufsen_text_content div {
+	font-weight: 700;
+	line-height: normal;
+	letter-spacing: .1875rem;
+	z-index: 2;
+	text-align: right;
+	text-transform: uppercase;
+	color: #fff;
+	padding: 0;
+	border: none;
+	background-color: transparent;
+	width: 95%;
+	white-space: normal;
+	margin: 0 5% 4% auto;
+}
+.olufsen_text_content div span {
+	position: relative;
+	display: inline-block;
+}
+.olufsen_text_content div span.arrow {
+	width: 60px;
+}
+.olufsen_text_content div span.arrow:before {
+	content: "";
+	width: 18px;
+	height: 2px;
+	background: #FFFFFF;
+	position: absolute;
+	top: 50%;
+	margin-top: -1px;
+	right: 1em;
+	transition: all 0.3s ease;
+}
+.olufsen_each_block:focus .olufsen_text_content div span.arrow:before, .olufsen_each_block:hover .olufsen_text_content div span.arrow:before {
+	width: 28px;
+}
+.olufsen_text_content div span.arrow:after {
+	content: "";
+	display: block;
+	position: absolute;
+	transition: all 0.5s ease-in-out;
+	top: 50%;
+	right: 1em;
+	width: .8em;
+	height: .8em;
+	transform-origin: 50% 50%;
+	transform: translate(0, -0.4em) rotate(45deg);
+	box-shadow: inset -0.15em 0.15em 0 0 #FFFFFF;
+	border-radius: 0 0.15em 0 0;
+}

@@ -1,0 +1,27 @@
+.akker_btn_cls {
+	transition: background-color .2s ease-in-out,border-color .2s ease-in-out,color .2s ease-in-out;
+	border-radius: 2px;
+	text-decoration: none;
+	display: -webkit-inline-flex;
+	display: -ms-inline-flexbox;
+	display: inline-flex;
+	font-weight: 200;
+	font-style: normal;
+	letter-spacing: .05rem;
+	padding: 1.25rem;
+	border: 2px solid #181818;
+	background-color: transparent;
+	color: #181818;
+	text-align: center;
+	-webkit-align-items: center;
+	-ms-flex-align: center;
+	align-items: center;
+	text-transform: uppercase;
+	cursor: pointer;
+	outline: 0;
+}
+.akker_btn_cls:active, .akker_btn_cls:focus, .akker_btn_cls:hover {
+	color: #fff;
+	border-color: #181818;
+	background-color: #181818;
+}

@@ -1,0 +1,739 @@
+@media(max-width: 1699.98px){
+	
+	h1 {
+		font-size: 8rem;
+	}
+	h2 {
+		font-size: 3rem;
+	}
+	h3 {
+		font-size: 3rem;
+	}
+	h3 {
+		font-size: 2.5rem;
+	}
+	h6 {
+		font-size: 1.6rem;
+	}
+	p {
+		font-size: 1.6rem;
+	}
+	.common-wrap {
+		padding-left: 3%;
+		padding-right: 3%;
+	}
+	.inner-wrap {
+		padding-left: 3%;
+		padding-right: 3%;
+	}
+	.meer-over {
+		right: -4rem;
+	}
+	/* *********home******** */
+	.accro-btm-2 {
+		right: 0;
+	}
+	.accro-btm-img img {
+		width: 43rem;
+	}
+	/* ********aanbod-dtl****** */
+	.anbod-top {
+		margin: 0 auto 5rem 16%;
+	}
+}
+@media (max-width:1399.98px){
+	h1 {
+		font-size: 6rem;
+	}
+	h2 {
+		font-size: 2.5rem;
+	}
+	h3 {
+		font-size: 2.5rem;
+	}
+	h3 {
+		font-size: 2.2rem;
+	}
+	h4 {
+		font-size: 2rem;
+	}
+	h6 {
+		font-size: 1.6rem;
+	}
+	.meer-over {
+		right: 0;
+	}
+	.accro .accordion-button::after {
+		width: 2rem;
+		height: 2rem;
+	}
+	.header-area li {
+		font-size: 1.8rem;
+		margin: 0 1.5rem;
+	}
+	.accro-btm-2{
+		width:30rem;
+	}
+	.accro-btm-img img {
+		width: 35rem;
+	}
+	.accro-img {
+		width: 60rem;
+		padding: 3rem
+	}
+	/* ********* aanbod-dtl ***** */
+	.aanbod-top {
+		max-width: 79rem;
+		margin: 0 auto 5rem 25%;
+	}
+	.back-btn {
+		margin-top: 18rem;
+		margin-bottom: -8rem;
+	}
+	.aanbod-dtl-top td h5{
+		font-size: 2rem;
+		margin-bottom: 1rem;
+	}
+	.small-car {
+		margin: 0 1rem;
+	}
+	.add-img img{
+		width: 2.5rem;
+	}
+	.tab-btn .nav-tabs .nav-item .nav-link {
+		padding: 1.6rem 1rem;
+	}
+	.tab-btn .nav-tabs .nav-item {
+		font-size: 1.6rem;
+	}
+	.kenmerken-tab ul li {
+		font-size: 1.5rem;
+	}
+	.kenmerken-tab ul li:nth-child(odd) {
+		background-position: left top 0.4rem;
+	}	
+}
+@media(max-width:1199.98px){
+	.ftr-right td,
+	.footer-area li ,
+	.ftr-mid td {
+		font-size: 1.4rem;
+	}
+	.accro {
+		padding-bottom: 8%;
+	}
+	.header-area li {
+		font-size: 1.6rem;
+		margin: 0 0.5rem;
+	}
+	/* ******imnner footer  ***** */
+	.footer-logo img {
+		width: 30rem;
+	}
+	/* ********* overons******** */
+	.overon-mid p {
+		padding-bottom: 29rem;
+	}
+	/* *************aanbod-dtl**************** */
+	.akker_btn_cls {
+		max-width: 30rem;
+	}
+	.aanbod-top {
+		max-width: 60rem;
+	}
+	.tab-btn .nav-tabs .nav-item .nav-link {
+		padding: 1.6rem 0.5rem;
+	}
+	.tab-btn .nav-tabs .nav-item {
+		margin: 0;
+		margin-left: 0;
+		margin-right: .5rem;
+		width: 19%;
+	}
+	.aanbod-contact-btm {
+		margin-top: 2rem;
+	}
+	.kenmerken-tab ul li {
+		font-size: 1.2rem;
+	}
+
+	/*%%%%%%%%%%%% 18 july css strat here %%%%%%%%%%%%*/
+	/* aanbod list page css */
+	.each-product-price-box {
+		padding: 3rem 1.5rem 3.6rem;
+	}
+
+	.each-products-left-text h4 {
+		font-size: 2rem;
+		padding-bottom: 1.5rem;
+	}
+
+	.each-products-right-text h4 {
+		font-size: 2rem;
+		padding-bottom: 1.5rem;
+	}
+
+	.each-products-left-text p {
+		font-size: 1.5rem;
+	}
+
+	.each-products-right-text p {
+		font-size: 1.5rem;
+	}
+
+	.each-product-price-box td {
+		font-size: 1.5rem;
+	}
+	/* %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% */
+}
+@media(max-width: 991px){
+	.dblock{
+		display: block;
+	}
+	.res-logo-styl{
+		width: 17rem;
+		margin-top: 0.6rem;
+	}
+	.header-area{
+		display: none;
+	}
+	.accro  ,
+	.home-gal{
+		padding: 4rem 0;
+	}
+	.accro-img {
+		width: 100%;
+		padding: 3rem;
+		margin-top: 4rem;
+	}
+	.gal-heading{
+		padding-bottom: 4rem;
+	}
+	.accro-btm-img {
+		margin-top: 3rem;
+	}
+	.accro-btm-2 {
+		width: 100%;
+		position: static;
+		margin:4rem 0;
+	}
+	.accro-btm-img img{
+		width: 100%;
+	}
+	.meer-over{
+		position: static;
+	}
+	.home-gal .text-center .txt-btn-2{
+		margin-top: 3rem;
+	}
+	.footer-area .col-lg-5.text-lg-end .row{
+		margin-left: 0;
+		margin-top: 4rem;
+	}
+	.social-icon ul {
+		margin-top: 4rem;
+	}
+	.ftr-mid tr:not(:last-child){
+		margin-bottom: 2rem;
+	}
+	.footer-area{
+		padding-top: 0;
+	}
+	.akker_btn_cls {
+		padding: 0.9rem 1.5rem;
+		font-size: 1.6rem;
+	}
+	.home-product{
+		padding-top:4rem;
+	}
+	/* ********** overons ********* */
+	.overon-mid .accro-img {
+		width: 100%;
+	}
+	.overons-mid-right img{
+		position: static;
+		width: 100%;
+	}
+	.overon-mid p {
+		padding-bottom: 4rem;
+	}
+	.overon-mid {
+		padding-top: 0;
+		padding-bottom: 4rem;
+	}
+	.overons-btm {
+		padding-top: 4rem;
+		padding-bottom: 4rem;
+	}
+	.overons-top .accro-btm-2{
+		margin-bottom: 0;
+	}
+	/* ****************aanbod-dtl******* */
+	.back-btn {
+		margin: 4rem 0;
+	}
+	.aanbod-top{
+		margin-left: 0;
+	}
+	.tab-btn .nav-tabs .nav-item {
+		font-size: 1.2rem;
+	}
+	.aanbod-top h4 {
+		margin-top: 1rem;
+	}
+	.aanbod-top {
+		margin-bottom: 2rem;
+	}
+
+	/*%%%%%%%%%%%% 18 july css strat here %%%%%%%%%%%%*/
+	/* diensten page css */
+	.each-section {
+		padding: 4rem 0;
+	}
+
+	.diensten-right-image-wrap {
+		padding-left: 0rem;
+	}
+
+	.diensten-area .each-section:nth-child(even) .diensten-left-text-wrap {
+		padding-left: 0rem;
+		padding-right: 0px;
+	}
+
+	.diensten-left-text-wrap p {
+		display: block;
+		overflow: auto;
+		max-width: 100%;
+		margin-bottom: 4rem;
+	}
+	.diensten-left-text-wrap h2 {
+		padding-bottom: 4rem;
+	}
+	/* aanbod list css */
+	.aanbod-filter-heading {
+		padding-bottom: 3rem;
+	}
+	.aanbond-select-option-btn {
+		background: url(../images/right-arrow.svg) transparent no-repeat 80% center/10px;
+	}
+	.each-aandbod-box-contain {
+		margin-bottom: 5rem;
+	}
+
+	.each-product-price-box {
+		padding: 3rem 1.5rem 1.6rem;
+	}
+
+	.each-product-price-box table {
+		margin-top: 3.2rem;
+	}
+
+	/* contact page css start here */
+
+	.contact-area {
+		background-color: #0E0E0E;
+		padding: 7rem 0;
+	}
+
+	.contact-area-heading h1 {
+		padding-bottom: 3.8rem;
+	}
+
+	.form-btn {
+		text-align: center;
+		margin-right: 0;
+	}
+
+	.contact-details {
+		width: 100%;
+		padding-top: 3rem;
+	}
+
+	.contact-map-outer {
+		margin-top: 5rem;
+	}
+
+	.contact-map {
+		margin: 4rem;
+	}
+
+	.contact-opening-time {
+		margin-top: 4rem;
+	}
+
+	.contact-opening-time-image {
+		padding-right: 0;
+	}
+
+	.contact-opening-time-text {
+		padding-top: 5rem;
+
+	}
+
+	.contact-opening-time-text h2 {
+		padding-bottom: 3rem;
+	}
+
+	.new-form-area {
+		padding: 7rem 0px;
+	}
+
+	.form-heading {
+		padding-bottom: 4rem;
+	}
+
+	.new-form-area .textarea-box {
+		height: 100%;
+		padding: 0;
+	}
+
+	.new-form-right-image {
+		padding-top: 6rem;
+	}
+
+	.new-form-right-image img {
+		height: auto;
+	}
+
+	.textarea-box textarea.form-control {
+		min-height: 22rem;
+		padding: 1.2rem;
+	}
+	/* %%%%%%%%%%%%%%% Diensten details %%%%%%%%%%%%%%%%% */
+	/* Diensten details area css start */
+	.diensten-details-area {
+		padding: 4rem 0;
+	}
+	.diensten-details-left-text p {
+		max-width: 100%;
+	}
+	.diensten-details-left-image {
+		max-width: 100%;
+		padding-bottom: 4rem;
+		margin-left: 0px;
+		padding-top: 6rem;
+	}
+	.diensten-details-right-image {
+		padding: 4rem;
+	}
+	.common-arrow img {
+		width: 1.5rem;
+	}
+	.modal-area .modal-dialog {
+		max-width: 90%;
+	}
+}
+@media(max-width: 767px){
+	.morgeninternet-footer{
+        margin-bottom : 45px !important;
+    }
+	#mobile-contact-bar img{
+		width: 20px;
+	}
+	#mobile-contact-bar {
+	    box-sizing: border-box;
+	    opacity: 1;
+	    position: fixed;
+	    width: 100%;
+	    z-index: 9998;
+	    left: 0;
+	    bottom: 0;
+	    display: block !important;
+	}
+	#mobile-contact-bar-outer {
+	  background-color: #9F7C5C;
+	  box-sizing: border-box;
+	  height: 45px;
+	  overflow: hidden;
+	  width: 100%;
+	}
+	#mobile-contact-bar ul {
+	  box-sizing: border-box;
+	  line-height: 0;
+	  list-style-type: none;
+	  margin: 0;
+	  padding: 0;
+	  position: relative;
+	  text-align: center;
+	  width: 100%;
+	  font-size: 0;
+	}
+	#mobile-contact-bar ul li {
+	  box-sizing: border-box;
+	  display: inline-block;
+	  text-align: center;
+	  height: 45px;
+	  line-height: 45px;
+	  width: 25%;
+	}
+	#mobile-contact-bar ul li a {
+	  color: rgba(255,255,255,0.9);
+	  cursor: pointer;
+	  display: block;
+	  height: 100%;
+	  position: relative;
+	  z-index: 9998;
+	}
+	.li_color {
+	  border-left: 1px solid #FFFFFF;
+	}
+	#mobile-contact-bar li:first-child img{
+		width: 18px;
+	}
+	/* *****home***** */
+	.common-wrap {
+		padding-left: 2%;
+		padding-right: 2%;
+	}
+	
+	.inner-wrap {
+		padding-left: 2%;
+		padding-right: 2%;
+	}
+	h1 {
+		font-size: 4rem;
+	}
+	h2 {
+		font-size: 2.2rem;
+	}
+	h3 {
+		font-size: 2.2rem;
+	}
+	h3 {
+		font-size: 2rem;
+	}
+	h4 {
+		font-size: 1.8rem;
+	}
+	p{
+		font-size: 1.4rem;
+	}
+	.akker_btn_cls {
+		padding: 0.9rem 1rem;
+	}
+	.ftr-mid{
+		margin: 2rem 0;
+	}
+	.each-home-gal-info {
+		padding: 2rem 2rem;
+	}
+	.accro .accordion-button::after {
+		width: 1.5rem;
+		height: 1.5rem;
+	}
+	.product-slider .common-arrow {
+		top: -4%;
+	}
+	.product-slider .swiper-button-next {
+		right:0;
+	}
+	.product-slider .swiper-button-prev {
+		left: auto;
+		right: 4rem;
+	}
+	.banner-content .txt-btn-2{
+		max-width: 20rem;
+		margin: 0;
+	}
+	.banner-content{
+		bottom: 2rem;
+	}
+	/* ******** inner-footer **** */
+	.footer-logo img {
+		width: 25rem;
+		margin-top: 3rem;
+		margin-bottom: 3rem;
+	}
+	/* *************** overons ***************  */
+	.overons-btm-left img{
+		height: 40vh;
+	}
+	.overons-btm-content {
+		left:2rem;
+		bottom: 2rem;
+	}
+	/* *****annbod-dtl***** */
+	.tab-btn .nav-tabs .nav-item {
+		margin-bottom: 1rem;
+		width: 48%;
+	}
+	.aanbod-dtl-top td{
+		display: inline-block;
+		width: 49%;
+		margin-bottom: 1.5rem;
+		text-align: left;
+	}
+	.tab-section .col-7 ,
+	.tab-section .col-5 {
+		width: 100%;
+	}
+	.tab-right-sec{
+		margin-top: 4rem;
+	}
+	.tab-btn {
+		margin-bottom: 2rem;
+	}
+	.dtl-tab-content-heading h2 {
+		padding-bottom: 2rem;
+	}
+	.aanbod-dtl-top td h5 {
+		font-size: 1.8rem;
+	}
+	.aanbod-dtl-top .inner-wrap {
+		margin-top: 2rem;
+	}
+	.aanbod-dtl-top table {
+		margin: 2rem auto;
+	}
+	.kenmerken-tab ul li:nth-child(odd) {
+		padding-left: 1rem;
+		background-size: 0.5rem;
+	}
+	/* .kenmerken-tab ul li {
+		font-size: 1.3rem;
+	} */
+	.tab-section .bullet-panel li:after {
+		background-size: 0.5rem;
+		top: 0.6rem;
+		width: 0.5rem;
+		height: 0.5rem;
+	}
+	/*%%%%%%%%%%%% 18 july css strat here %%%%%%%%%%%%*/
+	/* diensten page css */
+	.each-section {
+		padding: 5.5rem 0;
+	}
+
+	.diensten-left-text-wrap h2 {
+		padding-bottom: 4rem;
+	}
+
+	.diensten-left-text-wrap p {
+		margin-bottom: 5rem;
+	}
+
+	/* aanbod list css */
+
+	.each-product-price-box {
+		padding: 3rem 0rem 1.6rem;
+	}
+
+	.each-products-right-text h4 {
+		padding-top: 1rem;
+	}
+
+	.each-products-right-text p {
+		padding-top: 2rem;
+		text-align: left !important;
+	}
+
+	.each-product-price-box table {
+		margin-top: 2.5rem;
+	}
+
+	.each-product-price-box tr {
+		display: block;
+	}
+
+	.each-product-price-box td {
+		padding-right: 1.4rem;
+	}
+
+	.aanbod-filter-heading {
+		padding: 3rem 0;
+	}
+
+	.aanbond-select-option-btn {
+		background: url(../images/right-arrow.svg) transparent no-repeat 90% center/8px;
+		font-size: 1.4rem;
+	}
+
+	.txt-btn:hover::after {
+		left: 55%;
+	}
+
+	/* contact page css start here */
+
+	.contact-details table td {
+		padding-right: 0px;
+		font-size: 1.5rem;
+	}
+
+	.contact-area {
+		padding: 5rem 0;
+	}
+
+	.contact-area-heading h1 {
+		padding-bottom: 2.5rem;
+	}
+
+	.contact-map-outer {
+		margin-top: 3rem;
+	}
+
+	.contact-map {
+		margin: 1.5rem;
+	}
+
+	.contact-opening-time-text {
+		padding-top: 3.5rem;
+	}
+
+	.contact-opening-time-text h2 {
+		padding-bottom: 2rem;
+	}
+
+	.contact-opening-time-text table td a {
+		font-size: 16px;
+	}
+
+	.contact-details table td {
+		padding-right: 0px;
+		font-size: 1.5rem;
+		display: inline-block;
+		width: 100%;
+	}
+
+	.contact-map {
+		height: 36rem;
+	}
+
+	.new-form-area {
+		padding: 5rem 0px;
+	}
+
+	.new-form-area .from-wrapper .form-control {
+		font-size: 1.4rem;
+	}
+
+	.form-btn {
+		margin-top: 2.5rem;
+	}
+
+	.from-wrapper .form-btn .akker_btn_cls {
+		max-width: 20rem;
+	}
+	/* %%%%%%%%%%%%%%% Diensten details %%%%%%%%%%%%%%%%% */
+
+	.diensten-details-area {
+		padding: 5.5rem 0;
+	}
+	.diensten-details-right-image {
+		padding: 2rem;
+		border: 1px solid #9F7C5C;
+	}
+	/* %%%%%%%%%%%%%%%%% popup %%%%%%%%%%%%%%%% */
+	.modal-area .popup-content p {
+		padding: 3rem 0;
+	}
+	.close-img {
+		font-size: 2rem;
+		height: 4rem;
+		width: 4rem;
+	}
+}
+@media(max-width: 575px) {
+	.txt-btn:hover::after {
+		left: 70%;
+	}
+}
